@@ -7,11 +7,12 @@ import {
 } from "@/components/ui/navigation-menu";
 import { Button } from "@/components/ui/button";
 import Header from "@/components/Header";
+import Hero from "@/components/Hero";
 
 function page() {
   return (
-    <div className="flex justify-center py-2">
-
+    <div>
+      <Hero />
     </div>
   );
 }
