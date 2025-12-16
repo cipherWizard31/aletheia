@@ -1,5 +1,6 @@
 import React from 'react';
 import { Button } from "@/components/ui/button";
+import Link from 'next/link';
 
 const Hero: React.FC = () => {
     return (
@@ -12,9 +13,11 @@ const Hero: React.FC = () => {
                     Discover bible verses like never before with section based classification and advanced search features.
                 </p>
                 <div className="mt-6">
+                    <Link href="/verses">
                     <Button variant="default" className="bg-blue-600 hover:bg-blue-700">
                         Get Started
                     </Button>
+                    </Link>
                 </div>
             </div>
         </section>

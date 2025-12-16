@@ -14,12 +14,12 @@ export function Header() {
       <NavigationMenu className="">
         <NavigationMenuList className="flex justify-center space-x-6">
           <NavigationMenuItem>
-            <NavigationMenuLink href="#">Home</NavigationMenuLink>
+            <NavigationMenuLink href="/">Home</NavigationMenuLink>
           </NavigationMenuItem>
           <NavigationMenuItem>
             <NavigationMenuLink href="#">About</NavigationMenuLink>
           </NavigationMenuItem>
-          <NavigationMenuItem><Button>Verse Index</Button></NavigationMenuItem>
+          <Link href="/verses"><NavigationMenuItem><Button>Verse Index</Button></NavigationMenuItem></Link>
         </NavigationMenuList>
       </NavigationMenu>
     </div>
