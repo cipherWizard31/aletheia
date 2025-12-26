@@ -19,7 +19,7 @@ export function Header() {
           <NavigationMenuItem>
             <NavigationMenuLink href="#">About</NavigationMenuLink>
           </NavigationMenuItem>
-          <Link href="/verses"><NavigationMenuItem><Button>Verse Index</Button></NavigationMenuItem></Link>
+          <Link href="/verses" ><NavigationMenuItem><Button>Verse Index</Button></NavigationMenuItem></Link>
         </NavigationMenuList>
       </NavigationMenu>
     </div>
