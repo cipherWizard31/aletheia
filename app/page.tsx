@@ -1,15 +1,8 @@
-import React from "react";
-import {
-  NavigationMenu,
-  NavigationMenuItem,
-  NavigationMenuLink,
-  NavigationMenuList,
-} from "@/components/ui/navigation-menu";
-import { Button } from "@/components/ui/button";
-import Header from "@/components/Header";
+'use client';
 import Hero from "@/components/Hero";
 
-function page() {
+function Page() {
+
   return (
     <div>
       <Hero />
@@ -17,4 +10,4 @@ function page() {
   );
 }
 
-export default page;
+export default Page;

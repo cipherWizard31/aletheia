@@ -14,14 +14,13 @@ const Hero: React.FC = () => {
         </p>
         <div className="mt-6 flex justify-center gap-4">
           <Link href="/verses"></Link>
-          <Link href="/get-started">
             <Link
               href={"/verses"}
               className="inline-block bg-black text-white text-sm font-medium py-2 px-4 rounded hover:bg-gray-800 transition-colors"
             >
               Get Started
             </Link>
-          </Link>
+          
         </div>
       </div>
     </section>
