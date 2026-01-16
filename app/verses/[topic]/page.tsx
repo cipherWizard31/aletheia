@@ -1,33 +1,31 @@
-import verses from "../verses";
+"use client";
 
-export default function TopicPage({ params }: any) {
-  const { topic } = params;
 
-  // Filter verses by topic (tag)
-  const filteredVerses = verses.filter(v =>
-    v.tags.includes(topic)
-  );
+import verses  from "../../../data/verses";
+import { useParams } from "next/navigation";
+
+const TopicPage = () => {
+  const { topic } = useParams(); // Get the topic from the URL params
+
+  // Filter verses based on the topic
+  const filteredVerses = verses.filter((verse) => verse.tags.includes(topic));
 
   return (
     <div>
-      <h1>{topic}</h1>
-
-      {filteredVerses.length === 0 && (
+      <h1 className="w-full text-center">Verses about {topic}</h1>
+      {filteredVerses.length > 0 ? (
+        <ul>
+          {filteredVerses.map((verse) => (
+            <li key={verse.id}>
+              <strong>{verse.reference}</strong>: {verse.text}
+            </li>
+          ))}
+        </ul>
+      ) : (
         <p>No verses found for this topic.</p>
       )}
-
-      {filteredVerses.map(verse => (
-        <div key={verse.id}>
-          <strong>{verse.reference}</strong>
-          <p>{verse.text}</p>
-
-          <div>
-            {verse.tags.map(tag => (
-              <span key={tag}>{tag}</span>
-            ))}
-          </div>
-        </div>
-      ))}
     </div>
   );
-}
+};
+
+export default TopicPage;

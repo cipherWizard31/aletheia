@@ -1,6 +1,6 @@
 import React from "react";
 import "./verses.css";
-import verses from "./verses";
+import verses from "../../data/verses";
 
 
 const topics = [...new Set(verses.flatMap((v) => v.tags))];
