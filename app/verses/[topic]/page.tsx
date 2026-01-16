@@ -12,15 +12,17 @@ const TopicPage = () => {
 
   return (
     <div>
-      <h1 className="w-full text-center">Verses about {topic}</h1>
+      <h1 className="w-full text-center text-5xl py-7">Verses about <span className="font-bold capitalize italic">{topic}</span></h1>
       {filteredVerses.length > 0 ? (
-        <ul>
+        <div className="w-full text-center mb-5">
           {filteredVerses.map((verse) => (
-            <li key={verse.id}>
-              <strong>{verse.reference}</strong>: {verse.text}
-            </li>
+            <div key={verse.id} className="border-b border-gray-300 py-4 w-[70%] mx-auto">
+              {verse.text}
+              <br /> 
+              <strong className="italic">{verse.reference}</strong> 
+            </div>
           ))}
-        </ul>
+        </div>
       ) : (
         <p>No verses found for this topic.</p>
       )}
